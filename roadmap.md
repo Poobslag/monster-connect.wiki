@@ -10,7 +10,7 @@ Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking island
 
 ## Milestone 2: Seamless world integration
 
-Expand world layout (movement, camera, entry zones). Spawn puzzles in the world instead of switching scenes. Simple world decorations.
+Expand world layout (movement, camera, entry zones). Spawn puzzles in the world instead of switching scenes. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff.
 
 ## Milestone 3: CPU players
 
