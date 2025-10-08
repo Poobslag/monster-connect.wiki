@@ -12,6 +12,20 @@ Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking island
 
 Expand world layout (movement, camera, entry zones). Spawn puzzles in the world instead of switching scenes. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff.
 
+Unlocks:
+- Avatar colors
+- Avatar cosmetics (glasses? hats? think simple, like among us or cult of the lamb)
+- Puzzle passes (harder puzzles, special puzzles)
+- Cheats - easier puzzles, hints, one-time 'reveal a cell' button, etc
+- Emotes - facial expressions
+- UI customization
+- Music
+- Toys - musical instruments
+- Titles
+- New areas
+- Gifts
+- Gallery pictures; I'd love this to be like a diary of who you solved puzzles with. You solve 5 puzzles and get a picture of a boat, and it has little spaces for all the people who you solved those 5 puzzles with.
+
 ## Milestone 3: CPU players
 
 Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
