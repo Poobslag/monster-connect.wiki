@@ -25,6 +25,7 @@ Unlocks:
 - New areas
 - Gifts
 - Gallery pictures; I'd love this to be like a diary of who you solved puzzles with. You solve 5 puzzles and get a picture of a boat, and it has little spaces for all the people who you solved those 5 puzzles with.
+- Achievements/brags; being fast, solving a big puzzle, doing a lot of puzzles, etc
 
 This milestone won't include ALL of this -- but it will lay the groundwork for SOME of it. Stuff like an EXP / money system, and a handful of simple unlocks.
 
