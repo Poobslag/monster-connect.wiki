@@ -26,6 +26,8 @@ Unlocks:
 - Gifts
 - Gallery pictures; I'd love this to be like a diary of who you solved puzzles with. You solve 5 puzzles and get a picture of a boat, and it has little spaces for all the people who you solved those 5 puzzles with.
 
+This milestone won't include ALL of this -- but it will lay the groundwork for SOME of it. Stuff like an EXP / money system, and a handful of simple unlocks.
+
 ## Milestone 3: CPU players
 
 Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
