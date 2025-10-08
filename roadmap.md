@@ -1,0 +1,37 @@
+# Game vision
+
+Webfishing Sudoku with CPU players. Solve relaxing puzzles with cute monster companions. Make your own companions and share them online for other people to play with. Join online communities and make friends to solve puzzles with online.
+
+The monsters behave like real people, you learn about their lives and talk about life and get to know them. They are like real people with flaws and everyone will have their favorite monsters. They will be a snapshot of yourself at a certain point in your life. They might be annoying or boring or funny or mean.
+
+## Milestone 1: Core single-player prototype
+
+Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking islands, undo). Validation logic and win detection. Basic world scene that embeds one puzzle.
+
+## Milestone 2: Seamless world integration
+
+Expand world layout (movement, camera, entry zones). Spawn puzzles in the world instead of switching scenes. Simple world decorations.
+
+## Milestone 3: CPU players
+
+Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
+
+## Milestone 4: Local multiplayer
+
+Support multiple players on one device. Multiple avatars, colors, and cursers. Shared puzzle interaction. Splitscreen play.
+
+## Milestone 5: Online multiplayer
+
+Allow remote players to share the same world. Network synchronization for avatars and puzzles. Lobby and room hosting/joining. Chat persistence. Supports 2-8 players.
+
+## Milestone 6: Narrative foundation
+
+Fully flesh out one character. Give them a unique appearance and personality. Give them unique messages for things like joining a puzzle, abandoning a puzzle, going AFK, quitting the game.
+
+## Milestone 7: AI companion creator
+
+Enable players to design their own characters. Editor/importer for sprites, colors, dialogue. Manage local companions: import, export, remove.
+
+## Milestone 8: Steam integration
+
+Connect game to steam services. Steam login and friend invites. Steam workshop upload/download for custom companions. Achievements. Storefront.
