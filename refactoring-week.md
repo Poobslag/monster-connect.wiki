@@ -1,2 +1,2 @@
 # Refactoring backlog
-* _(The refactoring backlog is empty. Hooray!)_
+* Our [Tarjan logic](https://github.com/Poobslag/monster-connect/blob/af8e43e78eadf13c5763685681ca2a98f86e9f56/project/src/main/nurikabe/fast/chokepoint_map.gd) uses a recursive algorithm, but it may be more efficient if we can unroll the recursion.
