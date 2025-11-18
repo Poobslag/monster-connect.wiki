@@ -4,6 +4,10 @@ Webfishing Sudoku with CPU players. Solve relaxing puzzles with cute monster com
 
 The monsters behave like real people, you learn about their lives and talk about life and get to know them. They are like real people with flaws and everyone will have their favorite monsters. They will be a snapshot of yourself at a certain point in your life. They might be annoying or boring or funny or mean.
 
+## Progress:
+
+  * **October 2025:** Added initial nurikabe logic, player controls, solver. There is only one puzzle. The solver is too slow and doesn't scale well.
+
 ## Milestone 1: Core single-player prototype
 
 Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking islands, undo). Validation logic and win detection. Basic world scene that embeds one puzzle.
