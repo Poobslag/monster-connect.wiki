@@ -7,6 +7,7 @@ The monsters behave like real people, you learn about their lives and talk about
 ## Progress:
 
   * **October 2025:** Added initial nurikabe logic, player controls, solver. There is only one puzzle. The solver is too slow and doesn't scale well.
+  * **November 2025:** Major solver overhaul focused on performance and deduction quality. The solver identifies chokepoints and bifurcates less frequently. It can solve every puzzle in Nikoli's *Nurikabe 1*, solving large 14x24 puzzles in ~1700 msec.
 
 ## Milestone 1: Core single-player prototype
 
