@@ -3,3 +3,4 @@
 - [Refactoring week](refactoring-week)
 - [Release process](release-process)
 - [Roadmap](roadmap)
+- [Solver and generator research](solver-and-generator-research)
