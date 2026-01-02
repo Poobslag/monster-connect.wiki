@@ -8,7 +8,7 @@ The monsters behave like real people, you learn about their lives and talk about
 
   * **October 2025:** Added initial nurikabe logic, player controls, solver. There is only one puzzle. The solver is too slow and doesn't scale well.
   * **November 2025:** Major solver overhaul focused on performance and deduction quality. The solver identifies chokepoints and bifurcates less frequently. It can solve every puzzle in Nikoli's *Nurikabe 1*, solving large 14x24 puzzles in ~1700 msec.
-  * **December 2025:** Added puzzle generator. It only knows about 5 simple techniques, and usually gets stuck generating anything larger than 10x10. Improved solver performance with chain logic and other techniques. The solver can now solve large 14x24 puzzles in ~600 msec.
+  * **December 2025:** Added puzzle generator, which can generate 10x10s using a few simple techniques. Multiple solver improvements including chain logic and BFS optimizations. The solver can now solve large 14x24 puzzles in ~600 msec.
 
 ## Milestone 1: Core single-player prototype
 
