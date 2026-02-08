@@ -9,6 +9,7 @@ The monsters behave like real people, you learn about their lives and talk about
   * **October 2025:** Added initial nurikabe logic, player controls, solver. There is only one puzzle. The solver is too slow and doesn't scale well.
   * **November 2025:** Major solver overhaul focused on performance and deduction quality. The solver identifies chokepoints and bifurcates less frequently. It can solve every puzzle in Nikoli's *Nurikabe 1*, solving large 14x24 puzzles in ~1700 msec.
   * **December 2025:** Added puzzle generator, which can generate 10x10s using a few simple techniques. Multiple solver improvements including chain logic and BFS optimizations. The solver can now solve large 14x24 puzzles in ~600 msec.
+  * **January 2026:** Added genetic puzzle generation for larger, more complex puzzles. The overworld loads from a library of 300+ puzzles, and features a computer player who solves them alongside you, imitating a human solver.
 
 ## Milestone 1: Core single-player prototype
 
