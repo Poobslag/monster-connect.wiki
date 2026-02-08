@@ -15,7 +15,11 @@ The monsters behave like real people, you learn about their lives and talk about
 
 Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking islands, undo). Validation logic and win detection. Basic world scene that embeds one puzzle.
 
-## Milestone 2: Seamless world integration
+## Milestone 2 CPU players
+
+Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
+
+## Milestone 3: Seamless world integration
 
 Expand world layout (movement, camera, entry zones). Explore a cutesy 2D-in-3D aesthetic like Frog Spin or Cult Of The Lamb. Spawn puzzles in the world instead of switching scenes. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff.
 
@@ -35,10 +39,6 @@ Unlocks:
 - Achievements/brags; being fast, solving a big puzzle, doing a lot of puzzles, etc
 
 This milestone won't include ALL of this -- but it will lay the groundwork for SOME of it. Stuff like an EXP / money system, and a handful of simple unlocks.
-
-## Milestone 3: CPU players
-
-Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
 
 ## Milestone 4: Local multiplayer
 
