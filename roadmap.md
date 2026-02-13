@@ -17,11 +17,11 @@ Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking island
 
 ## Milestone 2: Seamless world integration with agents
 
-Spawn puzzles in the world instead of switching scenes. Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles. CPU players send messages. The player can react to messages from CPU players.
+Spawn puzzles in the world instead of switching scenes. Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles.
 
 ## Milestone 3: Cozy polish and progression
 
-Expand world layout (movement, camera, entry zones). Explore a cutesy 2D-in-3D aesthetic like Frog Spin or Cult Of The Lamb. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff.
+Expand world layout (movement, camera, entry zones). Explore a cutesy 2D-in-3D aesthetic like Frog Spin or Cult Of The Lamb. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff. Have conversations.
 
 Unlocks:
 - Avatar colors
