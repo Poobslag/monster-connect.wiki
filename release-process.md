@@ -10,7 +10,7 @@ Add and push the resulting changes to GitHub with a comment like `Update version
 
 ## Upload the files to GitHub
 
-Navigate to the [Turbo Fat releases page](https://github.com/Poobslag/turbofat/releases) and **Draft a new release**.
+Navigate to the [Monster Connect releases page](https://github.com/Poobslag/monster-connect/releases) and **Draft a new release**.
 
 Set the fields appropriately:
 
