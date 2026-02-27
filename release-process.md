@@ -21,15 +21,7 @@ Set the fields appropriately:
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
 
-Upload the Windows, Linux, Android and HTML5 releases to GitHub.
-
-Announce the release on Discord.
-
-## Upload the files to itch.io
-
-Upload the Windows, Linux, Android and HTML5 releases to itch.io.
-
-Create an itch.io development log.
+Upload the Windows and Linux releases to GitHub.
 
 ## Prepare next development release
 
