@@ -14,13 +14,19 @@ The monsters behave like real people, you learn about their lives and talk about
 
 ## Milestone 1: Core single-player prototype
 
+_(Complete; Oct 2025 - Jan 2026)_
+
 Procedural Nurikabe generator. Playable puzzle UI (drawing walls, marking islands, undo). Validation logic and win detection. Basic world scene that embeds one puzzle.
 
 ## Milestone 2: Seamless world integration with agents
 
+_(Complete; Jan 2026 - Feb 2026)_
+
 Spawn puzzles in the world instead of switching scenes. Populate the world with computer-controlled solvers. Basic pathfinding to nearby puzzles. CPU companions start, solve, or abandon puzzles.
 
 ## Milestone 3: Cozy polish and progression
+
+_(In progress; Mar 2026 - )_
 
 Expand world layout (movement, camera, entry zones). Explore a cutesy 2D-in-3D aesthetic like Frog Spin or Cult Of The Lamb. Simple world decorations. Gain experience from solving puzzles. Gain money from solving puzzles. Spend money on stuff. Have conversations.
 
