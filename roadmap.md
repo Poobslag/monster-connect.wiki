@@ -59,9 +59,9 @@ Allow remote players to share the same world. Network synchronization for avatar
 
 Fully flesh out one character. Give them a unique appearance and personality. Give them unique messages for things like joining a puzzle, abandoning a puzzle, going AFK, quitting the game.
 
-## Milestone 7: AI companion creator
+## Milestone 7: CPU player creator
 
-Enable players to design their own characters. Editor/importer for sprites, colors, dialogue. Manage local companions: import, export, remove.
+Enable players to design their own CPU players. Editor/importer for sprites, colors, dialogue. Manage local companions: import, export, remove.
 
 ## Milestone 8: Steam integration
 
