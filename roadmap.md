@@ -49,7 +49,7 @@ This milestone won't include ALL of this -- but it will lay the groundwork for S
 
 ## Milestone 4: Local multiplayer
 
-Support multiple players on one device. Multiple avatars, colors, and cursers. Shared puzzle interaction. Splitscreen play.
+Support multiple players on one device. Multiple avatars, colors, and cursors. Shared puzzle interaction. Splitscreen play.
 
 ## Milestone 5: Online multiplayer
 
