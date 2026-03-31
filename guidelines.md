@@ -118,6 +118,8 @@ class SomeClass:
 class SomeOtherClass:
 ```
 
+Avoid the `:=` type operator unless the type is on the same line.
+
 #### Comments
 
 All public classes, fields and functions with a non-trivial description are documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.compute_score(level_stats: Dictionary)` would warrant a comment, but a `Score.add_score(score_delta: int)` function would not.
