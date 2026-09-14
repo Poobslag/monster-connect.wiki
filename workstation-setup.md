@@ -1,4 +1,4 @@
-Monster Connect project for the first time
+# Opening and Running the Monster Connect project for the first time
 
 If you want to tinker with the project locally, you just need to run Godot and tell it where the game files are. Here is what you need to get started:
 
