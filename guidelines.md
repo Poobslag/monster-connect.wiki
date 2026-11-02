@@ -152,7 +152,7 @@ var inventory: Array[Dictionary]
 var _prefixes_by_mood: Dictionary[Creatures.Mood, Array] = {}
 ```
 
-Code which mentions a Godot issue use the syntax `Godot #12345 (https///www.example.com/)`. For example:
+Code which mentions a Godot issue use the syntax `Godot #12345 (https://www.example.com/)`. For example:
 ```swift
 # Workaround for Godot #40357 (https://github.com/godotengine/godot/issues/40357) to force the label to shrink to
 # its minimum size. Otherwise, [ScoreParticles] will be positioned incorrectly if the text ever shrinks.
