@@ -8,7 +8,7 @@ Link new wiki pages in [Home](https://github.com/Poobslag/monster-connect/wiki/)
 
 # Code style
 
-## General Code Structure
+## General code structure
 
 Code has a flat structure, early validation checks, and a single point of exit.
 
