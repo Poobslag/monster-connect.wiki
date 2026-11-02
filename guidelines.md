@@ -94,7 +94,7 @@ Comments and code are wrapped at 120 characters.
 
 Constants and export variables are public (not prefixed with an underscore.)
 
-Short setters follow the convention `set(value)` and utilize lambdas. Single-line setters are inlined alongside the method declaration. Long setters use separate setter functions.
+Short setters are written inline in the property declaration using `set(value)`. Single-line setters are inlined alongside the method declaration. Long setters use separate setter functions.
 
 ```swift
 var goal_high: int:
