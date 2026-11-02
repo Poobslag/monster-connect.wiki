@@ -16,33 +16,33 @@ Code has a flat structure, early validation checks, and a single point of exit.
 
 ``` swift
 static func get_child_members(parent: Node, group: String) -> Array[Node]:
-  if not parent:
-    return []
-  if not parent.is_inside_tree():
-    return []
-  
-  var child_members: Array[Node] = []
-  for member: Node in parent.get_tree().get_nodes_in_group(group):
-    if parent.is_ancestor_of(member):
-      child_members.append(member)
-  return child_members
+	if not parent:
+		return []
+	if not parent.is_inside_tree():
+		return []
+	
+	var child_members: Array[Node] = []
+	for member: Node in parent.get_tree().get_nodes_in_group(group):
+		if parent.is_ancestor_of(member):
+			child_members.append(member)
+	return child_members
 ```
 
 ❌ Bad:
 
 ``` swift
 static func get_child_members(parent: Node, group: String) -> Array[Node]:
-  if parent:
-    var child_members: Array[Node] = []
-    for member: Node in parent.get_tree().get_nodes_in_group(group):
-      if not parent.is_inside_tree():
-        return child_members
-      else:
-        if parent.is_ancestor_of(member):
-          child_members.append(member)
-    return child_members
-  else:
-    return []
+	if parent:
+		var child_members: Array[Node] = []
+		for member: Node in parent.get_tree().get_nodes_in_group(group):
+			if not parent.is_inside_tree():
+				return child_members
+			else:
+				if parent.is_ancestor_of(member):
+					child_members.append(member)
+		return child_members
+	else:
+		return []
 ```
 
 ## GDScript (.gd)
@@ -143,7 +143,7 @@ Array and Dictionary fields with nested types have their types documented. GDScr
 ## Stores a list of inventory items, each with a name and quantity.[br]
 ## [br]
 ## [b]Keys:[/b] ([code]Dictionary[String, Variant][/code]) An inventory item with [code]name[/code] and
-##     [code]quantity[/code] keys.
+## 	[code]quantity[/code] keys.
 var inventory: Array[Dictionary]
 
 ## Maps moods to string chat prefixes (emoticons).[br]
@@ -207,3 +207,4 @@ Shell scripts start with a documentation comment. If the shell script accepts pa
 #   delint.sh -c, delint.sh --clean:
 #     Correct simple errors which can be automatically corrected
 ```
+
