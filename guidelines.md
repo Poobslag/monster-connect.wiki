@@ -104,7 +104,7 @@ var goal_high: int:
 
 Initializers follow the convention`func _init(init_foo: Type) -> void`.
 
-Packed scenes follow the convention `export (PackedScene) var FooScene`, using upper-case and the suffix of 'Scene'.
+Packed scenes follow the convention `@export var FooScene: PackedScene`, using upper-case and the suffix of 'Scene'.
 
 Node groups are pluralized with snake case, such as `chat_choices` or `level_select_buttons`.
 
