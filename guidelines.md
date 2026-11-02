@@ -165,9 +165,9 @@ When using JSON dictionaries, data is extracted with `json.get("foo", "default")
 Objects which need to serialize/deserialize json use the following function names:
 
 ```swift
-func from_json_string_array(dict: Array) -> void:
-func from_json_dict(json: Dictionary) -> void:
-func to_json_dict() -> Dictionary:
+func from_json_string_array(json: Array[String]) -> void:
+func from_json_dict(json: Dictionary[String, Variant]) -> void:
+func to_json_dict() -> Dictionary[String, Variant]:
 ```
 
 JSON keys and values use `snake_case` to separate words. This is for consistency with Python conventions. (GDScript is similar to Python.)
