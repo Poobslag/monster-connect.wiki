@@ -102,7 +102,7 @@ var goal_high: int:
 	get(): return %Score.goal_high
 ```
 
-Initializers follow the convention`func _init(init_foo: Type) -> void`.
+Initializers follow the convention `func _init(init_foo: Type) -> void`.
 
 Packed scenes follow the convention `@export var FooScene: PackedScene`, using upper-case and the suffix of 'Scene'.
 
