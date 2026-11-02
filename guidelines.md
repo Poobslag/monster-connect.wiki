@@ -90,7 +90,7 @@ Some of these code ordering rules can be verified by running this series of [int
 
 ### Project-specific guidelines
 
-Comments and code are wrapped at 120 lines.
+Comments and code are wrapped at 120 characters.
 
 Constants and export variables are public (not prefixed with an underscore.)
 
